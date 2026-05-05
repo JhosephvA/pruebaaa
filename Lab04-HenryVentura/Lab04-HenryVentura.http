@@ -1,0 +1,6 @@
+@Lab04_HenryVentura_HostAddress = http://localhost:5110
+
+GET {{Lab04_HenryVentura_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
